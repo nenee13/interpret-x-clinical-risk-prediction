@@ -20,7 +20,7 @@ Traditional clinical risk models often act as black boxes and evaluate diseases 
 ## Architecture
 
 ### Overall System Pipeline
-![Overall Architecture](overall_architecture.jpg)
+![Overall Architecture](overall_architecture.png)
 
 ### Model Training & Patient Inference Architecture
 ![Model Architecture](model_architecture.png)
